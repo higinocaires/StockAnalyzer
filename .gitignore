@@ -8,7 +8,9 @@ env/
 
 # Generated output / data
 *.csv
-*.txt
+filtered_*.txt
+stock_recommendations_*.txt
+stock_analysis.txt
 
 # Logs
 *.log
