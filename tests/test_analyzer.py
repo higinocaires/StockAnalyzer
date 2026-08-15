@@ -57,6 +57,13 @@ def test_unknown_sector_uses_default_thresholds():
     assert thresholds == get_sector_thresholds("Default")
 
 
+def test_gics_aliases_use_tech_and_healthcare_thresholds():
+    assert get_sector_thresholds("Information Technology") == get_sector_thresholds(
+        "Technology"
+    )
+    assert get_sector_thresholds("Health Care") == get_sector_thresholds("Healthcare")
+
+
 def test_rsi_overbought_is_a_veto_signal():
     assert rsi_signal(70) == "overbought"
     assert rsi_signal(85) == "overbought"
